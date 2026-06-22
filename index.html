@@ -1,0 +1,734 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Amph — Communication Solutions</title>
+    <meta name="description"
+        content="Amph CS is one of the world's largest providers of high technology interconnect, sensor and antenna solutions. Our products Enable the Electronics Revolution across virtually every end market.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <!-- Preloader -->
+    <div id="preloader" class="preloader">
+        <div class="preloader-inner">
+            <div class="preloader-ring"></div>
+            <span class="preloader-text">Amph CS</span>
+        </div>
+    </div>
+
+    <!-- Navigation -->
+    <nav id="navbar" class="navbar">
+        <div class="nav-container">
+            <a href="#" class="nav-logo" aria-label="Amph CS Home">
+                <span class="logo-text">Amph CS</span>
+            </a>
+            <div class="nav-links" id="navLinks">
+                <a href="#hero" class="nav-link active">Home</a>
+                <a href="#markets" class="nav-link">Markets</a>
+                <a href="#products" class="nav-link">Products</a>
+                <a href="#about" class="nav-link">About</a>
+              
+                <a href="#contact" class="nav-link">Contact</a>
+            </div>
+            <div class="nav-actions">
+                <button class="search-btn" id="searchBtn" aria-label="Search">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                        stroke-linecap="round" stroke-linejoin="round">
+                        <circle cx="11" cy="11" r="8"></circle>
+                        <path d="M21 21l-4.35-4.35"></path>
+                    </svg>
+                </button>
+                <button class="nav-hamburger" id="hamburger" aria-label="Toggle Menu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Search Overlay -->
+    <div class="search-overlay" id="searchOverlay">
+        <div class="search-container">
+            <button class="search-close" id="searchClose" aria-label="Close Search">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M18 6L6 18M6 6l12 12" />
+                </svg>
+            </button>
+            <div class="search-input-wrapper">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                    stroke-linecap="round" stroke-linejoin="round">
+                    <circle cx="11" cy="11" r="8"></circle>
+                    <path d="M21 21l-4.35-4.35"></path>
+                </svg>
+                <input type="text" class="search-input" placeholder="Search products, markets, solutions..." autofocus>
+            </div>
+            <div class="search-suggestions">
+                <span class="suggestion-tag">Connectors</span>
+                <span class="suggestion-tag">Automotive</span>
+                <span class="suggestion-tag">5G Solutions</span>
+                <span class="suggestion-tag">Sensors</span>
+                <span class="suggestion-tag">Cable Assemblies</span>
+            </div>
+        </div>
+    </div>
+
+    <!-- Mobile Menu -->
+    <div class="mobile-menu" id="mobileMenu">
+        <div class="mobile-menu-content">
+            <a href="#hero" class="mobile-link">Home</a>
+            <a href="#markets" class="mobile-link">Markets</a>
+            <a href="#products" class="mobile-link">Products</a>
+            <a href="#about" class="mobile-link">About</a>
+            
+            <a href="#contact" class="mobile-link">Contact</a>
+        </div>
+    </div>
+
+    <!-- Hero Section -->
+    <section id="hero" class="hero">
+        <div class="hero-bg">
+            <img src="images/hero_background.png" alt="Electronics Revolution Background" class="hero-bg-img">
+            <div class="hero-overlay"></div>
+            <div class="hero-particles" id="heroParticles"></div>
+        </div>
+        <div class="hero-content">
+
+            <h1 class="hero-title animate-on-scroll">
+                Enabling the<br>
+                <span class="gradient-text">Electronics Revolution</span>
+            </h1>
+            <p class="hero-subtitle animate-on-scroll">
+                One of the world's largest providers of high technology interconnect, sensor, and antenna solutions —
+                powering innovation across every industry.
+            </p>
+
+        </div>
+    </section>
+
+
+
+    <!-- Markets Served Section -->
+    <section id="markets" class="markets-section">
+        <div class="container">
+            <div class="section-header animate-on-scroll">
+
+                <h2 class="section-title">Markets We Serve</h2>
+                <p class="section-subtitle">Delivering cutting-edge interconnect solutions across the world's most
+                    demanding industries</p>
+            </div>
+            <div class="markets-grid">
+                <!-- Market Card 1 - Automotive -->
+                <div class="market-card animate-on-scroll" data-delay="0">
+                    <div class="market-img-wrapper">
+                        <img src="images/auto.jpg" alt="Automotive Market" class="market-img">
+                        <div class="market-img-overlay"></div>
+                    </div>
+                    <div class="market-content">
+                        
+                        <h3 class="market-title">Automotive</h3>
+                        <p class="market-desc">Leading supplier of advanced interconnect systems, sensors, and antennas
+                            for a growing array of automotive applications.</p>
+                       
+                    </div>
+                </div>
+                <!-- Market Card 2 - Broadband -->
+                <div class="market-card animate-on-scroll" data-delay="100">
+                    <div class="market-img-wrapper">
+                        <img src="images/market_broadband.png" alt="Broadband Market" class="market-img">
+                        <div class="market-img-overlay"></div>
+                    </div>
+                    <div class="market-content">
+        
+                <h3 class="market-title">Broadband</h3>
+                        <p class="market-desc">World leader in broadband communication products for cable, satellite and
+                            telecommunications, video and data networks.</p>
+                       
+                    </div>
+                </div>
+                <!-- Market Card 3 - Commercial Aerospace -->
+                <div class="market-card animate-on-scroll" data-delay="200">
+                    <div class="market-img-wrapper">
+                        <img src="images/aero.jpg"  alt="Commercial Aerospace Market" class="market-img">
+                        <div class="market-img-overlay"></div>
+                    </div>
+                    <div class="market-content">
+                        
+                        <h3 class="market-title">Commercial Aerospace</h3>
+                        <p class="market-desc">Leading provider of high-performance interconnect systems and components
+                            to the commercial aerospace market.</p>
+                     
+                    </div>
+                </div>
+                <!-- Market Card 4 - Defense -->
+                <div class="market-card animate-on-scroll" data-delay="300">
+                    <div class="market-img-wrapper">
+                        <img src="images/fight.jpg" alt="Defense Market" class="market-img">
+                        <div class="market-img-overlay"></div>
+                    </div>
+                    <div class="market-content">
+                        
+                        <h3 class="market-title">Defense</h3>
+                        <p class="market-desc">World leader in the design, manufacture and supply of high-performance
+                            interconnect systems for harsh environment defense applications.</p>
+                     
+                    </div>
+                </div>
+                <!-- Market Card 5 - Industrial -->
+                <div class="market-card animate-on-scroll" data-delay="0">
+                    <div class="market-img-wrapper">
+                        <img src="images/industrial.png" alt="Industrial" class="market-img">
+                        
+                        <div class="market-img-overlay"></div>
+                    </div>
+                    <div class="market-content">
+                       
+                        <h3 class="market-title">Industrial</h3>
+                        <p class="market-desc">Leading supplier of high-performance interconnect systems, sensors and
+                            antennas for a broad range of industrial applications.</p>
+                      
+                    </div>
+                </div>
+                <!-- Market Card 6 - IT Datacom -->
+                <div class="market-card animate-on-scroll" data-delay="100">
+                    <div class="market-img-wrapper">
+                        <img src="images/it.jpg" alt="Industrial" class="market-img">
+                        <div class="market-img-placeholder datacom"></div>
+                        <div class="market-img-overlay"></div>
+                    </div>
+                    <div class="market-content">
+                        
+                        <h3 class="market-title">IT Datacom</h3>
+                        <p class="market-desc">Market leader in interconnect development for the information technology
+                            and datacom market, with industry-leading high-speed solutions.</p>
+                       
+                    </div>
+                </div>
+                <!-- Market Card 7 - Mobile Devices -->
+                <div class="market-card animate-on-scroll" data-delay="200">
+                    <div class="market-img-wrapper">
+                        <img src="images/mob.jpg" alt="Industrial" class="market-img">
+                        <div class="market-img-placeholder mobile"></div>
+                        <div class="market-img-overlay"></div>
+                    </div>
+                    <div class="market-content">
+                        
+                        <h3 class="market-title">Mobile Devices</h3>
+                        <p class="market-desc">Designs and manufactures an extensive range of interconnect products,
+                            antennas and electromechanical components for mobile computing.</p>
+                       
+                    </div>
+                </div>
+                <!-- Market Card 8 - Mobile Networks -->
+                <div class="market-card animate-on-scroll" data-delay="300">
+                    <div class="market-img-wrapper">
+                        <img src="images/networks.jpg" alt="Industrial" class="market-img">
+                        <div class="market-img-placeholder networks"></div>
+                        <div class="market-img-overlay"></div>
+                    </div>
+                    <div class="market-content">
+                       
+                        <h3 class="market-title">Mobile Networks</h3>
+                        <p class="market-desc">Leading global interconnect solutions provider to the mobile networks
+                            market with a wide product portfolio including antennas and connectors.</p>
+                
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Products Section -->
+    <section id="products" class="products-section">
+        <div class="container">
+            <div class="section-header animate-on-scroll">
+              
+                <h2 class="section-title">Product Solutions</h2>
+                <p class="section-subtitle">Click below to explore our comprehensive range of industry-leading product
+                    solutions</p>
+            </div>
+            <div class="products-grid">
+                <div class="product-card animate-on-scroll" data-delay="0">
+                     <div class="market-img-wrapper">
+                        <img src="images/connect.png" alt="Industrial" class="market-img">
+                        <div class="market-img-placeholder networks"></div>
+                        <div class="market-img-overlay"></div>
+                    </div>
+                    <h3 class="product-title">Connectors</h3>
+                    <p class="product-desc">High-reliability interconnect solutions for every application and
+                        environment</p>
+                    <span class="product-arrow">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2">
+                            <path d="M7 17l9.2-9.2M17 17V7.8H7.8" />
+                        </svg>
+                    </span>
+                </div>
+                <div class="product-card animate-on-scroll" data-delay="50">
+                      <div class="market-img-wrapper">
+                        <img src="images/cable.jpg" alt="Industrial" class="market-img">
+                        <div class="market-img-placeholder networks"></div>
+                        <div class="market-img-overlay"></div>
+                    </div>
+                    <h3 class="product-title">Cable Assemblies</h3>
+                    <p class="product-desc">Custom and standard cable assembly solutions engineered for performance</p>
+                    <span class="product-arrow">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2">
+                            <path d="M7 17l9.2-9.2M17 17V7.8H7.8" />
+                        </svg>
+                    </span>
+                </div>
+                <div class="product-card animate-on-scroll" data-delay="100">
+                      <div class="market-img-wrapper">
+                        <img src="images/sensor.png" alt="Industrial" class="market-img">
+                        <div class="market-img-placeholder networks"></div>
+                        <div class="market-img-overlay"></div>
+                    </div>
+                    <h3 class="product-title">Sensors</h3>
+                    <p class="product-desc">Advanced sensing technologies for precision measurement and control</p>
+                    <span class="product-arrow">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2">
+                            <path d="M7 17l9.2-9.2M17 17V7.8H7.8" />
+                        </svg>
+                    </span>
+                </div>
+                <div class="product-card animate-on-scroll" data-delay="150">
+                    <div class="market-img-wrapper">
+                        <img src="images/anteena.jpg" alt="Industrial" class="market-img">
+                        <div class="market-img-placeholder networks"></div>
+                        <div class="market-img-overlay"></div>
+                    </div>
+                    <h3 class="product-title">Antenna Solutions</h3>
+                    <p class="product-desc">Next-generation antenna technologies for wireless connectivity</p>
+                    <span class="product-arrow">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2">
+                            <path d="M7 17l9.2-9.2M17 17V7.8H7.8" />
+                        </svg>
+                    </span>
+                </div>
+                <div class="product-card animate-on-scroll" data-delay="200">
+                      <div class="market-img-wrapper">
+                        <img src="images/busbar.jpg" alt="Industrial" class="market-img">
+                        <div class="market-img-placeholder networks"></div>
+                        <div class="market-img-overlay"></div>
+                    </div>
+                    <h3 class="product-title">Power Distribution</h3>
+                    <p class="product-desc">Reliable power distribution and management solutions</p>
+                    <span class="product-arrow">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2">
+                            <path d="M7 17l9.2-9.2M17 17V7.8H7.8" />
+                        </svg>
+                    </span>
+                </div>
+                <div class="product-card animate-on-scroll" data-delay="250">
+                      <div class="market-img-wrapper">
+                        <img src="images/cable raw.jpg" alt="Industrial" class="market-img">
+                        <div class="market-img-placeholder networks"></div>
+                        <div class="market-img-overlay"></div>
+                    </div>
+                    <h3 class="product-title">Raw Cable</h3>
+                    <p class="product-desc">Premium raw cable products for diverse industrial needs</p>
+                    <span class="product-arrow">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2">
+                            <path d="M7 17l9.2-9.2M17 17V7.8H7.8" />
+                        </svg>
+                    </span>
+                </div>
+                <div class="product-card animate-on-scroll" data-delay="300">
+                     <div class="market-img-wrapper">
+                        <img src="images/Basic PCB Design Guidelines.jpg" alt="Industrial" class="market-img">
+                        <div class="market-img-placeholder networks"></div>
+                        <div class="market-img-overlay"></div>
+                    </div>
+                    <h3 class="product-title">Printed Circuits</h3>
+                    <p class="product-desc">High-density printed circuit boards and flexible circuits</p>
+                    <span class="product-arrow">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2">
+                            <path d="M7 17l9.2-9.2M17 17V7.8H7.8" />
+                        </svg>
+                    </span>
+                </div>
+                <div class="product-card animate-on-scroll" data-delay="350">
+                      <div class="market-img-wrapper">
+                        <img src="images/acce.png" alt="Industrial" class="market-img">
+                        <div class="market-img-placeholder networks"></div>
+                        <div class="market-img-overlay"></div>
+                    </div>
+                    <h3 class="product-title">Accessories & Other</h3>
+                    <p class="product-desc">Complementary products and accessories for complete solutions</p>
+                    <span class="product-arrow">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2">
+                            <path d="M7 17l9.2-9.2M17 17V7.8H7.8" />
+                        </svg>
+                    </span>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- About Section -->
+    <section id="about" class="about-section">
+        <div class="container">
+            <div class="about-grid">
+                <div class="about-content animate-on-scroll">
+                    <span class="section-tag">About Amph CS</span>
+                    <h2 class="section-title">Pioneering Connectivity<br>Since <span class="highlight">1932</span></h2>
+                    <p class="about-text">
+                        Amph CS is one of the world's largest providers of high technology interconnect, sensor, and
+                        antenna solutions. Our products <strong>Enable the Electronics Revolution</strong> across
+                        virtually every end market including Automotive, Broadband Communications, Commercial Aerospace,
+                        Defense, Industrial, Information Technology and Data Communications, Mobile Devices and Mobile
+                        Networks.
+                    </p>
+                    <div class="about-features">
+                        
+                        <div class="feature-item">
+                            <div class="feature-icon">
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                    stroke-width="2">
+                                    <circle cx="12" cy="12" r="10" />
+                                    <path d="M2 12h20" />
+                                    <path
+                                        d="M12 2a15.3 15.3 0 014 10 15.3 15.3 0 01-4 10 15.3 15.3 0 01-4-10 15.3 15.3 0 014-10z" />
+                                </svg>
+                            </div>
+                            <div>
+                                <h4>Global Presence</h4>
+                                <p>Operations in over 40 countries worldwide</p>
+                            </div>
+                        </div>
+                        <div class="feature-item">
+                            <div class="feature-icon">
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                    stroke-width="2">
+                                    <path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z" />
+                                </svg>
+                            </div>
+                            <div>
+                                <h4>Innovation First</h4>
+                                <p>Leading-edge solutions for next-gen technology</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-visual animate-on-scroll">
+                    <div class="about-img-wrapper">
+                        <img src="images/products_showcase.png" alt="Amph CS Products Showcase" class="about-img">
+                        <div class="about-img-overlay"></div>
+                    </div>
+                    <div class="floating-card card-1">
+                        <span class="card-icon">🌍</span>
+                        <div>
+                            <strong>40+</strong>
+                            <span>Countries</span>
+                        </div>
+                    </div>
+                    
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured Stories Section -->
+    <section id="stories" class="stories-section">
+        <div class="container">
+            <div class="section-header animate-on-scroll">
+                <span class="section-tag">News & Insights</span>
+                <h2 class="section-title">Featured Stories</h2>
+                <p class="section-subtitle">Stay updated with the latest from Amph CS</p>
+            </div>
+            <div class="stories-grid">
+                <div class="story-card story-card-large animate-on-scroll">
+                    <div class="story-img-wrapper">
+                        <div class="story-img-placeholder story-revolution"></div>
+                        <div class="story-overlay"></div>
+                    </div>
+                    <div class="story-content">
+                        <span class="story-category">Corporate</span>
+                        <h3 class="story-title">We Enable the Electronics Revolution</h3>
+                        <p class="story-desc">Discover how Amph CS is at the forefront of technological innovation,
+                            connecting the world's most advanced electronic systems.</p>
+                        <a href="#" class="story-link">
+                            Read Story
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2">
+                                <path d="M5 12h14M12 5l7 7-7 7" />
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+                <div class="story-card animate-on-scroll" data-delay="100">
+                    <div class="story-img-wrapper">
+                        <div class="story-img-placeholder story-sustainability"></div>
+                        <div class="story-overlay"></div>
+                    </div>
+                    <div class="story-content">
+                        <span class="story-category">Sustainability</span>
+                        <h3 class="story-title">2024 Sustainability Report</h3>
+                        <p class="story-desc">Read about our commitment to environmental stewardship and sustainable
+                            practices.</p>
+                        <a href="#" class="story-link">
+                            Read Report
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2">
+                                <path d="M5 12h14M12 5l7 7-7 7" />
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+                <div class="story-card animate-on-scroll" data-delay="200">
+                    <div class="story-img-wrapper">
+                        <div class="story-img-placeholder story-heroes"></div>
+                        <div class="story-overlay"></div>
+                    </div>
+                    <div class="story-content">
+                        <span class="story-category">People</span>
+                        <h3 class="story-title">Heroes of Amph CS</h3>
+                        <p class="story-desc">Celebrating the exceptional individuals who make Amph CS great every day.
+                        </p>
+                        <a href="#" class="story-link">
+                            Read More
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2">
+                                <path d="M5 12h14M12 5l7 7-7 7" />
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Us Section -->
+    <section id="contact" class="contact-section">
+        <div class="container">
+            <div class="section-header animate-on-scroll">
+                <h2 class="section-title">Contact Us</h2>
+            </div>
+
+            <!-- Quick Action Cards -->
+            <div class="contact-quick-actions animate-on-scroll" data-delay="100">
+                <a href="#" class="contact-action-card">
+                    <div class="contact-action-icon">
+                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                            <path d="M9 5H7a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2V7a2 2 0 00-2-2h-2"/>
+                            <rect x="9" y="3" width="6" height="4" rx="1"/>
+                            <path d="M9 14l2 2 4-4"/>
+                        </svg>
+                    </div>
+                    <div class="contact-action-text">
+                        <strong>Environmental Compliance</strong>
+                    </div>
+                    <div class="contact-action-arrow">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <circle cx="12" cy="12" r="10"/>
+                            <path d="M12 8l4 4-4 4"/>
+                            <path d="M8 12h8"/>
+                        </svg>
+                    </div>
+                </a>
+                <a href="#" class="contact-action-card">
+                    <div class="contact-action-icon">
+                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                            <path d="M17 21v-2a4 4 0 00-4-4H5a4 4 0 00-4 4v2"/>
+                            <circle cx="9" cy="7" r="4"/>
+                            <path d="M23 21v-2a4 4 0 00-3-3.87"/>
+                            <path d="M16 3.13a4 4 0 010 7.75"/>
+                        </svg>
+                    </div>
+                    <div class="contact-action-text">
+                        <strong>Interested in a career at Amph CS?</strong>
+                    </div>
+                    <div class="contact-action-arrow">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <circle cx="12" cy="12" r="10"/>
+                            <path d="M12 8l4 4-4 4"/>
+                            <path d="M8 12h8"/>
+                        </svg>
+                    </div>
+                </a>
+                <a href="#" class="contact-action-card">
+                    <div class="contact-action-icon">
+                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                            <path d="M21 15a2 2 0 01-2 2H7l-4 4V5a2 2 0 012-2h14a2 2 0 012 2z"/>
+                            <path d="M8 10h.01"/>
+                            <path d="M12 10h.01"/>
+                            <path d="M16 10h.01"/>
+                        </svg>
+                    </div>
+                    <div class="contact-action-text">
+                        <strong>Chat with us!</strong>
+                        <span>Our LiveChat supports globally.<br>We are available 24/5</span>
+                    </div>
+                    <div class="contact-action-arrow">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <circle cx="12" cy="12" r="10"/>
+                            <path d="M12 8l4 4-4 4"/>
+                            <path d="M8 12h8"/>
+                        </svg>
+                    </div>
+                </a>
+            </div>
+
+            <!-- Contact Form -->
+            <div class="contact-form-wrapper animate-on-scroll" data-delay="200">
+                <p class="contact-form-intro">All other enquiries, please submit your request below:</p>
+                <form class="contact-form" id="contactForm">
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="firstName">First name<span class="required">*</span></label>
+                            <input type="text" id="firstName" name="firstName" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="lastName">Last name<span class="required">*</span></label>
+                            <input type="text" id="lastName" name="lastName" required>
+                        </div>
+                    </div>
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="email">Email<span class="required">*</span></label>
+                            <input type="email" id="email" name="email" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="phone">Mobile phone number</label>
+                            <input type="tel" id="phone" name="phone">
+                        </div>
+                    </div>
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="company">Company name<span class="required">*</span></label>
+                            <input type="text" id="company" name="company" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="jobTitle">Job title</label>
+                            <input type="text" id="jobTitle" name="jobTitle">
+                        </div>
+                    </div>
+                    <div class="form-row form-row-3">
+                        <div class="form-group">
+                            <label for="country">Country/Region<span class="required">*</span></label>
+                            <input type="text" id="country" name="country" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="state">State/Region<span class="required">*</span></label>
+                            <input type="text" id="state" name="state" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="postalCode">Postal code<span class="required">*</span></label>
+                            <input type="text" id="postalCode" name="postalCode" required>
+                        </div>
+                    </div>
+                    <div class="form-group form-group-full">
+                        <label for="message">Message<span class="required">*</span></label>
+                        <textarea id="message" name="message" rows="5" required></textarea>
+                    </div>
+                    <div class="form-checkboxes">
+                        <label class="checkbox-label">
+                            <input type="checkbox" id="receiveComms" name="receiveComms">
+                            <span class="checkbox-custom"></span>
+                            Yes, I would like to receive communication from Amph CS
+                        </label>
+                        <label class="checkbox-label">
+                            <input type="checkbox" id="consent" name="consent" required>
+                            <span class="checkbox-custom"></span>
+                            I consent Amph CS to store and process the provided information<span class="required">*</span>
+                        </label>
+                    </div>
+                    <p class="form-legal">
+                        By clicking the submit button, you agree to
+                        <a href="#">Amph CS's Privacy Policy</a> &
+                        <a href="#">Terms and Conditions.</a>
+                    </p>
+                    <button type="submit" class="btn btn-submit">
+                        Submit
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M5 12h14M12 5l7 7-7 7"/>
+                        </svg>
+                    </button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-top">
+                <div class="footer-brand">
+                    <span class="footer-logo">Amph CS</span>
+                    <p class="footer-tagline">Enabling the Electronics Revolution since 1932. Connecting the world's
+                        most advanced technologies.</p>
+                    <div class="footer-socials">
+                        <a href="#" class="social-link" aria-label="LinkedIn">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                                <path
+                                    d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z" />
+                            </svg>
+                        </a>
+                        <a href="#" class="social-link" aria-label="YouTube">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                                <path
+                                    d="M23.498 6.186a3.016 3.016 0 00-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 00.502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 002.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 002.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z" />
+                            </svg>
+                        </a>
+                        <a href="#" class="social-link" aria-label="Facebook">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                                <path
+                                    d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z" />
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+                <div class="footer-links-grid">
+                    <div class="footer-col">
+                        <h4 class="footer-col-title">About Amph CS</h4>
+                        <a href="#" class="footer-link">Our Company</a>
+                        <a href="#" class="footer-link">Product News</a>
+                        <a href="#" class="footer-link">Investor Relations</a>
+                        <a href="#" class="footer-link">Sustainability</a>
+                    </div>
+                    <div class="footer-col">
+                        <h4 class="footer-col-title">Resources</h4>
+                        <a href="#" class="footer-link">Supplier Responsibility</a>
+                        <a href="#" class="footer-link">Anti-Human Trafficking</a>
+                        <a href="#" class="footer-link">Transparency in Coverage</a>
+                        <a href="#" class="footer-link">Careers</a>
+                    </div>
+                    <div class="footer-col">
+                        <h4 class="footer-col-title">Customer Support</h4>
+                        <a href="#" class="footer-link">Product Locator</a>
+                        <a href="#" class="footer-link">Locations</a>
+                        <a href="#" class="footer-link">Contact Us</a>
+                        <a href="#" class="footer-link">Technical Support</a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p class="copyright">&copy; 2026 Amph CS Corporation. All rights reserved.</p>
+                <div class="footer-legal">
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Terms of Use</a>
+                    <a href="#">Sitemap</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
